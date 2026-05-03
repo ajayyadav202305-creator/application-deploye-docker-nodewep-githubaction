@@ -38,8 +38,10 @@ app.get("/", async(req, res )=>{
 })
 
 module.exports=[{name:"ajay",rahul:"vijay"}]
-app.listen(8080,()=>{
-console.log("server is  running on 4000")
-})
+// app.listen(8080,()=>{
+// console.log("server is  running on 4000")
+// })
 
-
+app.listen(8080, '0.0.0.0', () => {
+  console.log("Server running");
+});
