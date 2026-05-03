@@ -5,7 +5,7 @@ const cors = require("cors")
 app.use(cors())
 
 app.get("/hello",(req,res)=>{
-    return res.status(200).send({status:true, message:"hello world"})
+    return res.status(200).send({status:true, message:"hello world Ajay yadav"})
 })
 app.get("/", async(req, res )=>{
      try {
